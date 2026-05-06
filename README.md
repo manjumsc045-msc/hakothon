@@ -1,0 +1,2 @@
+# hakothon
+crop desease detection
